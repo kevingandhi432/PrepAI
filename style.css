@@ -1,0 +1,16 @@
+body {
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    color: #00ffd5;
+}
+
+.card {
+    background-color: #1f2933;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
